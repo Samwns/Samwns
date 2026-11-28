@@ -256,7 +256,7 @@ const TRACKS = [
     youtube: 'https://www.youtube.com/@DEX-i1f',
     instagram: 'https://www.instagram.com/_dex_i1f/',
     livepix: LIVEPIX_URL,
-    coffee: 'https://www.buymeacoffee.com/',
+    kofi: 'https://ko-fi.com/samwns',
     playlist: `https://music.youtube.com/playlist?list=${PLAYLIST_ID}`,
   };
   const ALIASES = { '1': 'dossie', '2': 'projetos', '3': 'workstation', '4': 'diretivas', '5': 'contato',
@@ -291,7 +291,7 @@ const TRACKS = [
       print(`RELAY -> ${cmd.toUpperCase()}`, 'out');
     } else if (cmd === 'help' || cmd === 'ajuda') {
       print('TELAS: dossie projetos workstation diretivas contato', 'out');
-      print('LINKS: github youtube instagram livepix coffee playlist', 'out');
+      print('LINKS: github youtube instagram livepix kofi playlist', 'out');
       print('OUTROS: clear date whoami sfx play pause next prev', 'out');
     } else if (cmd === 'clear' || cmd === 'cls') {
       log.innerHTML = '';

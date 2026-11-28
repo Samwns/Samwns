@@ -105,7 +105,7 @@ AUDIO ............. Rock / Metal / Synth
 Se alguma ferramenta, compilador ou projeto meu foi útil, dá pra apoiar o desenvolvimento independente:
 
 [![LivePix](https://img.shields.io/badge/APOIAR_VIA-LIVEPIX-000000?style=for-the-badge&labelColor=e8e8e8)](https://livepix.gg/samnws)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-000000?style=for-the-badge&logo=buymeacoffee&logoColor=e8e8e8)](https://www.buymeacoffee.com/)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-samwns-000000?style=for-the-badge&logo=kofi&logoColor=e8e8e8)](https://ko-fi.com/samwns)
 
 ---
 

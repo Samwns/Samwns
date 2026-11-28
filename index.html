@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>_DEX // TERMLINK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- BOOT DO SISTEMA -->
+  <div id="boot-screen" aria-hidden="true">
+    <div class="boot-inner">
+      <pre id="boot-text"></pre>
+      <div class="boot-bar"><i id="boot-fill"></i></div>
+    </div>
+    <p class="boot-skip">CLIQUE OU APERTE QUALQUER TECLA PARA PULAR</p>
+  </div>
+  <canvas id="dots" aria-hidden="true"></canvas>
+
+  <div class="wrapper">
+    <div class="content">
+
+      <!-- LOGO ASCII QUE EMBARALHA (passe o mouse) -->
+      <section class="hero-logo">
+        <canvas id="logo-grid" role="img" aria-label="DEX / SAMWNS"></canvas>
+      </section>
+
+      <!-- TOPO -->
+      <header class="site">
+        <div class="col info">
+          <h4>_DEX Systems (tm) <br /><b>O</b>bsidian <b>F</b>ault <b>S</b>cript Operating Shell (OFS-OS)</h4>
+          <p>----------------------------------------</p>
+          <p>OFS-OS v 1.0.26</p>
+          <p>(c)2026 _DEX // @SAMWNS</p>
+          <p>- NODE 001 // PUBLIC ACCESS -</p>
+        </div>
+        <div class="col status">
+          <p><span class="dim">TIME</span> <span id="clock">--:--:--</span></p>
+          <p><span class="dim">DATE</span> <span id="date">--/--/----</span></p>
+          <p><span class="dim">LINK</span> ONLINE</p>
+          <p><a href="#" id="sfx-btn" class="toggle">SFX: ON</a></p>
+        </div>
+      </header>
+
+      <nav class="site" aria-label="Seções">
+        <ul>
+          <li><a href="#dossie" data-screen="dossie" class="active">1. Dossiê</a></li>
+          <li><a href="#projetos" data-screen="projetos">2. Projetos</a></li>
+          <li><a href="#workstation" data-screen="workstation">3. Workstation</a></li>
+          <li><a href="#diretivas" data-screen="diretivas">4. Diretivas</a></li>
+          <li><a href="#contato" data-screen="contato">5. Contato</a></li>
+        </ul>
+      </nav>
+
+      <p>Operator Integrated Record System (OIRS)</p>
+      <p>Operator (OPR) - Dex // Systems &amp; Compiler Dev</p>
+      <p class="boot" id="boot"></p>
+
+      <div class="layout">
+      <!-- TELAS -->
+      <main id="screens">
+
+        <section class="screen active" id="dossie" aria-label="Dossiê">
+          <h2>&gt; CAT /OPERATOR/DOSSIE.TXT</h2>
+          <div class="dossie">
+            <figure class="pip">
+              <img src="https://github.com/Samwns.png" alt="Avatar de Dex (@Samwns)" onerror="this.parentNode.classList.add('nosignal')" />
+              <figcaption>OPR-ID // 001</figcaption>
+            </figure>
+            <div class="type">
+              <p>Sou programador independente e faço localização de jogos. Meu principal projeto é a <b>Obsidian Fault Script (OFS)</b>. Também gosto de ouvir música.</p>
+            </div>
+          </div>
+          <table class="spec">
+            <tr><td>HANDLE</td><td>@SAMWNS / @DEX-I1F</td></tr>
+            <tr><td>FOCUS</td><td>COMPILERS / C / C++ / RUST / PORTS</td></tr>
+            <tr><td>CORE PROJECT</td><td>OBSIDIAN FAULT SCRIPT</td></tr>
+            <tr><td>STATUS</td><td>ACTIVE // NIGHT SHIFT<span class="cursor">_</span></td></tr>
+          </table>
+        </section>
+
+        <section class="screen" id="projetos" aria-label="Projetos">
+          <h2>&gt; LS -LA /PROJECTS</h2>
+          <ul class="records">
+            <li>
+              <a href="https://github.com/Samwns/Obsidian-Fault-Script" target="_blank" rel="noreferrer">PRJ-001 // OBSIDIAN FAULT SCRIPT</a>
+              <p>[ACTIVE] Linguagem híbrida compilada com lexer próprio, parser Pratt, VM de bytecode, backend LLVM, inline assembly e syscalls diretas.</p>
+              <p class="dim">C++ · LLVM · ASM · COMPILER</p>
+            </li>
+            <li>
+              <a href="https://github.com/Samwns/REX" target="_blank" rel="noreferrer">PRJ-002 // REX TOOLCHAIN</a>
+              <p>[IN DEV] Ferramentas de linha de comando em C/C++ para organizar, compilar e inspecionar projetos nativos.</p>
+              <p class="dim">C/C++ · CLI · BUILD SYSTEM</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="screen" id="workstation" aria-label="Workstation">
+          <h2>&gt; SYSINFO --NODE 001</h2>
+          <table class="spec">
+            <tr><td>OPERATING SYSTEM</td><td>Nobara Linux (Fedora base) + Windows dual-boot</td></tr>
+            <tr><td>ARCHITECTURE</td><td>AMD Ryzen · 32 GB DDR4 · NVMe</td></tr>
+            <tr><td>LANGUAGES</td><td>C, C++, Rust, x86_64 ASM, OFS, Lua, Java</td></tr>
+            <tr><td>EDITORS &amp; SHELL</td><td>Neovim / VS Code · Zsh · Git · GCC / Clang / LLVM</td></tr>
+            <tr><td>ENGINES &amp; ART</td><td>Godot 4.x · Blender · Blockbench · Aseprite</td></tr>
+            <tr><td>AUDIO</td><td>Rock / Metal / Synth</td></tr>
+          </table>
+        </section>
+
+        <section class="screen" id="diretivas" aria-label="Diretivas">
+          <h2>&gt; QUEUE --LIST</h2>
+          <p class="dim">Clique numa diretiva para marcar como concluída. Fica salvo neste navegador.</p>
+          <ul class="queue" id="queue">
+            <li data-id="d1">Alcançar self-hosting estável na Obsidian Fault Script</li>
+            <li data-id="d2">Expandir biblioteca padrão sem libc da OFS</li>
+            <li data-id="d3">Refinar pipeline de build do REX Toolchain</li>
+            <li data-id="d4">Publicar novos devlogs técnicos e experimentos</li>
+          </ul>
+        </section>
+
+        <section class="screen" id="contato" aria-label="Contato">
+          <h2>&gt; RELAY --CONNECT</h2>
+          <ul class="relays">
+            <li><a href="https://github.com/Samwns" target="_blank" rel="noreferrer">GITHUB // SAMWNS</a></li>
+            <li><a href="https://www.youtube.com/@DEX-i1f" target="_blank" rel="noreferrer">YOUTUBE // @DEX-I1F</a></li>
+            <li><a href="https://www.instagram.com/_dex_i1f/" target="_blank" rel="noreferrer">INSTAGRAM // @_DEX_I1F</a></li>
+          </ul>
+          <p class="gap">Se alguma ferramenta, compilador ou projeto meu foi útil, dá pra apoiar o desenvolvimento independente:</p>
+          <div class="support">
+            <a class="btn-big" id="livepix-btn" href="https://livepix.gg/samnws" target="_blank" rel="noreferrer">APOIAR VIA LIVEPIX</a>
+            <a class="btn-big ghost" href="https://www.buymeacoffee.com/" target="_blank" rel="noreferrer">BUY ME A COFFEE</a>
+          </div>
+        </section>
+
+        <!-- LINHA DE COMANDO -->
+        <form class="cmd" id="cmd" autocomplete="off">
+          <div class="cmd-log" id="cmd-log" aria-live="polite"></div>
+          <label for="cmd-input">&gt;</label>
+          <input id="cmd-input" type="text" placeholder="digite um comando (help)" spellcheck="false" autocapitalize="off" />
+        </form>
+      </main>
+
+      <!-- WIDGETS -->
+      <aside class="widgets" aria-label="Status">
+        <div class="widget pill"><span class="tag">ONLINE</span> DEX // NODE-001</div>
+
+        <div class="widget">
+          <div class="w-head"><span>now_playing.exe</span><span>x</span></div>
+          <div class="yt-box"><div id="yt-player"></div></div>
+          <p class="hi track" id="track-title">ROKZIN // PLAYLIST</p>
+          <p class="dim" id="track-state">AGUARDANDO SINAL...</p>
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="player-ctrl">
+            <button type="button" id="prev-btn" aria-label="Anterior">|&lt;</button>
+            <button type="button" id="play-btn" aria-label="Tocar">PLAY</button>
+            <button type="button" id="next-btn" aria-label="Próxima">&gt;|</button>
+          </div>
+          <a href="https://music.youtube.com/playlist?list=PLXfgsQ4CfS2Q" target="_blank" rel="noreferrer" class="w-link">ABRIR NO YT MUSIC</a>
+        </div>
+
+        <div class="widget">
+          <div class="w-head"><span>info</span><span>x</span></div>
+          <ul class="mini">
+            <li><span>name</span>Dex</li>
+            <li><span>role</span>Systems Dev</li>
+            <li><span>status</span>night shift</li>
+          </ul>
+        </div>
+
+        <a class="btn-big" href="https://livepix.gg/samnws" target="_blank" rel="noreferrer" data-livepix>LIVEPIX</a>
+      </aside>
+      </div>
+
+      <footer class="site">
+        <p>----------------------------------------</p>
+        <p>TECLAS 1-5 TROCAM DE TELA // "/" ABRE O COMANDO // END OF LOG<span class="cursor">_</span></p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
